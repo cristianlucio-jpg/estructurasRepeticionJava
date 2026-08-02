@@ -21,7 +21,7 @@ public class arreglo {
     /**
      * Método principal que ejecuta el programa.
      * 
-     * Este método solicita al usuario la cantidad de elementos,
+     * Este método solicita al usuario la cantidad de numeros,
      * luego lee los números ingresados y finalmente los muestra
      * en el mismo orden en que fueron introducidos.
      * 
@@ -30,21 +30,21 @@ public class arreglo {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese la cantidad de elementos: ");
-        int cantidadElementos = teclado.nextInt();
+        System.out.print("Indique la cantidad de numeros a ingresar: ");
+        int cantidadNumero = teclado.nextInt();
 
         // Se crea el arreglo con la cantidad indicada por el usuario
-        int[] numeros = new int[cantidadElementos];
+        double[] numeros = new double[cantidadNumero];
 
         // Se leen los números y se almacenan en el arreglo
-        for (int i = 0; i < cantidadElementos; i++) {
-            System.out.print("Ingrese número " + (i + 1) + ": ");
-            numeros[i] = teclado.nextInt();
+        for (int i = 0; i < cantidadNumero; i++) {
+            System.out.print("Ingrese número (real(,)/entero)" + (i + 1) + ": ");
+            numeros[i] = teclado.nextDouble();
         }
 
         // Se muestran los números en el orden ingresado
-        System.out.println("Elementos ingresados:");
-        for (int numero : numeros) {
+        System.out.println("Numeros ingresados:");
+        for (double numero : numeros) {
             System.out.println(numero);
         }
 

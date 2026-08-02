@@ -3,7 +3,7 @@ package ejercicio01;
 import java.util.Scanner;
 
 /**
- * Clase tablaMultiplicar.
+ * Clase tablaMultiplicacion.
  * 
  * Objetivo: Mostrar la tabla de multiplicar de un número ingresado.
  * 
@@ -18,7 +18,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class tablaMultiplicar {
+public class tablaMultiplicacion {
 
     /**
      * Método principal que ejecuta el programa.
@@ -31,7 +31,7 @@ public class tablaMultiplicar {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese un número: ");
+        System.out.print("Indique la tabla de multiplicar (1-10): ");
         int numeroBase = teclado.nextInt();
 
         // El bucle for recorre los valores del 1 al 10.

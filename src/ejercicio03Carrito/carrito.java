@@ -30,7 +30,7 @@ public class carrito {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese la cantidad de productos: ");
+        System.out.print("Indique la cantidad de productos a ingresar: ");
         int cantidadProductos = teclado.nextInt();
 
         double totalCompra = 0;

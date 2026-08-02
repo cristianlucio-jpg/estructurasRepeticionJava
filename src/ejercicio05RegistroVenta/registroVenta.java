@@ -18,7 +18,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class registrosVentas {
+public class registroVenta {
 
     /**
      * Método principal que ejecuta el programa.
@@ -32,20 +32,20 @@ public class registrosVentas {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese la cantidad de ventas: ");
-        int cantidadVentas = teclado.nextInt();
+        System.out.print("Indique la cantidad de ventas a ingresar: ");
+        int cantidadVenta = teclado.nextInt();
 
-        double totalVentas = 0;
+        double totalVenta = 0;
 
-        // Se leen los valores de cada venta y se acumulan en totalVentas
-        for (int i = 1; i <= cantidadVentas; i++) {
+        // Se leen los valores de cada venta y se acumulan en totalVenta
+        for (int i = 1; i <= cantidadVenta; i++) {
             System.out.print("Ingrese el valor de la venta " + i + ": ");
             double valorVenta = teclado.nextDouble();
-            totalVentas += valorVenta;
+            totalVenta += valorVenta;
         }
 
         // Se muestra el resultado final
-        System.out.println("El total de ventas es: $" + totalVentas);
+        System.out.println("El total de ventas es: $" + totalVenta);
 
         teclado.close(); // Buen hábito: cerrar el recurso Scanner
     }

@@ -19,11 +19,11 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 
 | Ejercicio        | Clase                  | Descripción |
 |------------------|------------------------|-------------|
-| TablaMultiplicar | `tablaMultiplicar.java` | Genera la tabla de multiplicar de un número ingresado. |
+| TablaMultiplicacion | `tablaMultiplicacion.java` | Genera la tabla de multiplicar de un número ingresado. |
 | Arreglo          | `arreglo.java`          | Maneja operaciones básicas con arreglos. |
 | Carrito          | `carrito.java`          | Simula un carrito de compras con repetición. |
-| PromedioNotas    | `promedioNotas.java`    | Calcula el promedio de notas ingresadas por el usuario. |
-| RegistrosVentas  | `registrosVentas.java`  | Gestiona registros de ventas usando estructuras repetitivas. |
+| PromedioNota    | `promedioNota.java`    | Calcula el promedio de notas ingresadas por el usuario. |
+| RegistrosVenta  | `registroVenta.java`  | Gestiona registros de ventas usando estructuras repetitivas. |
 
 ---
 
@@ -38,16 +38,24 @@ Forma parte de un portafolio académico y profesional orientado a la práctica d
 
 ---
 
+## Tecnologías usadas
+- Java
+- JDK (Java Development Kit)
+- NetBeans IDE
+
 ## Estructura del proyecto
 ```text
 estructurasRepeticionJava/
 ├── src/
-│   ├── ejercicio01TablaMultiplicar/tablaMultiplicar.java
+│   ├── ejercicio01TablaMultiplicacion/tablaMultiplicacion.java
 │   ├── ejercicio02Arreglo/arreglo.java
 │   ├── ejercicio03Carrito/carrito.java
-│   ├── ejercicio04PromedioNotas/promedioNotas.java
-│   └── ejercicio05RegistrosVentas/registrosVentas.java
+│   ├── ejercicio04PromedioNota/promedioNota.java
+│   └── ejercicio05RegistroVenta/registroVenta.java
+├── .gitignore
+├── LICENSE
 └── README.md
+
 Autor
 Cristian Alexis Lucio Narváez  
 Proyecto académico y portafolio profesional en Java.

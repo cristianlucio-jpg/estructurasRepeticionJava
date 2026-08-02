@@ -17,7 +17,7 @@ import java.util.Scanner;
  * 
  * @author Cristian Alexis Lucio Narváez
  */
-public class promedioNotas {
+public class promedioNota {
 
     /**
      * Método principal que ejecuta el programa.
@@ -32,7 +32,7 @@ public class promedioNotas {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Ingrese la cantidad de notas: ");
+        System.out.print("Indique la cantidad de notas a ingresar: ");
         int cantidadNotas = teclado.nextInt();
 
         double sumaNotas = 0;
