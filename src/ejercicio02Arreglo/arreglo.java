@@ -31,13 +31,13 @@ public class arreglo {
         Scanner teclado = new Scanner(System.in);
 
         System.out.print("Indique la cantidad de numeros a ingresar: ");
-        int cantidadNumero = teclado.nextInt();
+        int cantidadNumeros = teclado.nextInt();
 
         // Se crea el arreglo con la cantidad indicada por el usuario
-        double[] numeros = new double[cantidadNumero];
+        double[] numeros = new double[cantidadNumeros];
 
         // Se leen los números y se almacenan en el arreglo
-        for (int indiceElemento = 0; indiceElemento < cantidadNumero; indiceElemento++) {
+        for (int indiceElemento = 0; indiceElemento < cantidadNumeros; indiceElemento++) {
             System.out.print("Ingrese número (real(,)/entero)" + (indiceElemento + 1) + ": ");
             numeros[indiceElemento] = teclado.nextDouble();
         }
