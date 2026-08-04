@@ -33,12 +33,12 @@ public class registroVenta {
         Scanner teclado = new Scanner(System.in);
 
         System.out.print("Indique la cantidad de ventas a ingresar: ");
-        int cantidadVenta = teclado.nextInt();
+        int cantidadVentas = teclado.nextInt();
 
         double totalVenta = 0;
 
         // Se leen los valores de cada venta y se acumulan en totalVenta
-        for (int i = 1; i <= cantidadVenta; i++) {
+        for (int numeroVenta = 1; numeroVenta <= cantidadVentas; numeroVenta++) {
             System.out.print("Ingrese el valor de la venta " + i + ": ");
             double valorVenta = teclado.nextDouble();
             totalVenta += valorVenta;
