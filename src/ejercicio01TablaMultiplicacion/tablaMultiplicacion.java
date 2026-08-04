@@ -36,8 +36,8 @@ public class tablaMultiplicacion {
 
         // El bucle for recorre los valores del 1 al 10.
         // En cada iteración se calcula el producto y se muestra en pantalla.
-        for (int i = 1; i <= 10; i++) {
-            System.out.println(numeroBase + " x " + i + " = " + (numeroBase * i));
+        for (int multiplicador = 1; multiplicador <= 10; multiplicador++) {
+            System.out.println(numeroBase + " x " + multiplicador + " = " + (numeroBase * multiplicador));
         }
 
         teclado.close(); // Buen hábito: cerrar el recurso Scanner
