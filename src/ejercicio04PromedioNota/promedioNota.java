@@ -38,8 +38,8 @@ public class promedioNota {
         double sumaNotas = 0;
 
         // Se leen las notas y se acumulan en sumaNotas
-        for (int i = 1; i <= cantidadNotas; i++) {
-            System.out.print("Ingrese la nota " + i + ": ");
+        for (int numeroNota = 1; numeroNota <= cantidadNotas; numeroNota++) {
+            System.out.print("Ingrese la nota " + numeroNota + ": ");
             double nota = teclado.nextDouble();
             sumaNotas += nota;
         }
