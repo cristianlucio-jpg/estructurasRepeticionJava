@@ -39,7 +39,7 @@ public class registroVenta {
 
         // Se leen los valores de cada venta y se acumulan en totalVenta
         for (int numeroVenta = 1; numeroVenta <= cantidadVentas; numeroVenta++) {
-            System.out.print("Ingrese el valor de la venta " + i + ": ");
+            System.out.print("Ingrese el valor de la venta " + numeroVenta + ": ");
             double valorVenta = teclado.nextDouble();
             totalVenta += valorVenta;
         }
