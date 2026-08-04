@@ -37,7 +37,7 @@ public class arreglo {
         double[] numeros = new double[cantidadNumero];
 
         // Se leen los números y se almacenan en el arreglo
-        for (int indiceElemento = 0; indiceElemento < cantidadNumero; i++) {
+        for (int indiceElemento = 0; indiceElemento < cantidadNumero; indiceElemento++) {
             System.out.print("Ingrese número (real(,)/entero)" + (indiceElemento + 1) + ": ");
             numeros[indiceElemento] = teclado.nextDouble();
         }
