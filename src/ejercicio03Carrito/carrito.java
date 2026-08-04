@@ -37,7 +37,7 @@ public class carrito {
 
         // Se leen los precios de cada producto y se acumulan en totalCompra
         for (int numeroProducto = 1; numeroProducto <= cantidadProductos; numeroProducto++) {
-            System.out.print("Ingrese el precio del producto " + nombreProducto + ": ");
+            System.out.print("Ingrese el precio del producto " + numeroProducto + ": ");
             double precioProducto = teclado.nextDouble();
             totalCompra += precioProducto;
         }
